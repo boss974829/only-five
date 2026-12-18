@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Only Five</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <header>
+      <svg viewBox="0 0 16 16" class="mark" aria-hidden="true">
+        <rect width="16" height="16" rx="3" fill="#26231d" />
+        <g fill="#e8a04a">
+          <rect x="1" y="5" width="2" height="6" rx="0.4" />
+          <rect x="4" y="5" width="2" height="6" rx="0.4" />
+          <rect x="7" y="5" width="2" height="6" rx="0.4" />
+          <rect x="10" y="5" width="2" height="6" rx="0.4" />
+          <rect x="13" y="5" width="2" height="6" rx="0.4" />
+        </g>
+      </svg>
+      <div>
+        <h1>Only Five</h1>
+        <p id="count">0 of 5</p>
+      </div>
+    </header>
+    <ol id="slots"></ol>
+    <form id="search">
+      <input id="q" type="search" placeholder="Search a name, @handle, or link" autocomplete="off" />
+    </form>
+    <p id="note"></p>
+    <ul id="results"></ul>
+    <section class="import">
+      <h2>Import a setup</h2>
+      <textarea id="paste" rows="3" placeholder="Paste the JSON copied from Only Five"></textarea>
+      <div class="row">
+        <button type="button" id="import-paste">Import paste</button>
+        <label class="file">
+          Choose file
+          <input id="file" type="file" accept="application/json,.json" />
+        </label>
+      </div>
+    </section>
+    <script src="popup.js"></script>
+  </body>
+</html>

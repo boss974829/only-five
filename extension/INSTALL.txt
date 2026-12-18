@@ -1,0 +1,13 @@
+Only Five for Firefox
+
+1. In Firefox, open about:debugging
+2. Choose This Firefox
+3. Click Load Temporary Add-on
+4. Select manifest.json in this folder
+
+The add-on stays loaded until you quit Firefox.
+A permanent install has to be signed by Mozilla (addons.mozilla.org).
+
+Open the toolbar button to pick five channels.
+On YouTube, Home and Up next then show only those channels.
+Import onlyfive-channels.json from the web app if you already picked them there.
